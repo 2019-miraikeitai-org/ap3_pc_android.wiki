@@ -1,6 +1,8 @@
 Welcome to the ap3_pc_android wiki!
 
+## aoi用 git操作メモ
 
+```
  1.  cloneする (pullする)
   $ git clone http://github.com/2019-miraikeitai-org/ap3_pc_android ($ git pull)
  2.  状態を確認する
@@ -21,3 +23,4 @@ Welcome to the ap3_pc_android wiki!
  10. chromeでgithubのページを見て pull request をだす。 mergeする。 (リモート)ブランチを消す
  11. (ローカル)ブランチを消す
   $ git branch -d aoi
+```
